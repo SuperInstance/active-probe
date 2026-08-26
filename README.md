@@ -2,6 +2,10 @@
 
 BoundaryProbe + ConsistencyProbe + CoverageProbe + TerrainMap — active sonar for constraint discovery
 
+<p align="center">
+  <img src="assets/images/hero.jpg" width="680" alt="A sweeping amber beam reveals the unseen edges of the dark hold — boundaries exist before you find them">
+</p>
+
 ## Dependencies
 
 servo-mind
